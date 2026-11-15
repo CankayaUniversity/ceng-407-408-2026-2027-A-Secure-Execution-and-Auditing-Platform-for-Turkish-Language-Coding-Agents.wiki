@@ -6,7 +6,7 @@ This project aims to develop a secure execution and auditing platform for coding
 
 ## Documents
 
-- [Literature & Related Work](Literature-&-Related-Work)
+- [Literature Review](Literature-Review)
 
 ## Advisor
 
