@@ -8,7 +8,7 @@ This project aims to develop a secure execution and auditing platform for coding
 
 - [Literature Review](Literature-Review)
 - [Research Objectives & Hypotheses](Research-Objectives-%26-Hypotheses)
-
+- [Project Plan](Project-Plan)
 ## Advisor
 
 - Asst. Prof. Dr. Ayşe Nurdan Saran
