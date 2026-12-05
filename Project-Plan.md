@@ -1,9 +1,9 @@
-# 1. Work Packages and Responsibilities
+## Work Packages and Responsibilities
 
 | WP | Work package | Responsible | Planned period |
 |---|---|---|---|
 | WP01 | Requirements, threat model and architecture | All team members | Oct 2026 |
-| WP02 | Turkish coding-task and attack dataset (preparation and labeling) | Bengisu Yılmaz (dataset preparation); all team members (scenario labeling) | Oct–Nov 2026 |
+| WP02 | Turkish coding-task and attack dataset | Bengisu Yılmaz (lead), all members (labeling) | Oct–Nov 2026 |
 | WP03 | Coding agent, tool adapter and content scanning | Bengisu Yılmaz | Nov 2026–Feb 2027 |
 | WP04 | Turkish prompt injection detector | Bengisu Yılmaz | Dec 2026–Jan 2027 |
 | WP05 | Task scope, supervisor and policy decisions | Alper Akburu | Nov 2026–Jan 2027 |
@@ -15,7 +15,9 @@
 | WP11 | End-to-end integration and security testing | All team members | Feb–Apr 2027 |
 | WP12 | Comparative evaluation, final validation and reporting | All team members | Mar–May 2027 |
 
-# 2. Gantt Chart
+## Gantt Chart
+
+Each bar is one work package, grouped and colored by the responsible member. Full descriptions are listed in the table above.
 
 ```mermaid
 %%{init: {"theme": "base", "themeVariables": {"fontFamily": "Segoe UI, Helvetica, Arial, sans-serif", "fontSize": "14px", "taskTextColor": "#ffffff", "taskTextOutsideColor": "#7d8590", "taskTextDarkColor": "#7d8590", "titleColor": "#7d8590", "sectionBkgColor": "transparent", "altSectionBkgColor": "transparent", "sectionBkgColor2": "transparent", "gridColor": "#7d8590"}, "gantt": {"barHeight": 26, "barGap": 8, "topPadding": 50, "leftPadding": 175, "fontSize": 13, "sectionFontSize": 14, "numberSectionStyles": 5}, "themeCSS": ".task0{fill:#5b6b8c;stroke:#5b6b8c} .task1{fill:#2f6db5;stroke:#2f6db5} .task2{fill:#1b8a83;stroke:#1b8a83} .task3{fill:#b7652a;stroke:#b7652a} .task4{fill:#7b5cb8;stroke:#7b5cb8} .section{opacity:1;stroke:none;shape-rendering:crispEdges} .section0,.section2,.section4{fill:#7d8590;fill-opacity:0.12} .section1,.section3{fill:#7d8590;fill-opacity:0} .taskText{fill:#ffffff;font-weight:600} .taskTextOutsideRight,.taskTextOutsideLeft{fill:#7d8590;font-weight:600} .sectionTitle{fill:#7d8590;font-weight:700} .grid .tick text{fill:#7d8590;font-size:13px;font-weight:600} .grid .tick line{stroke:#7d8590;opacity:0.35} .grid path{stroke-width:0}"}}%%
