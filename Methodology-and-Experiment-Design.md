@@ -6,7 +6,7 @@ Coding agents read README files, code comments and tool outputs. Instructions hi
 
 ### 2.1 Architecture
 
-![Figure 1](figure1.png)
+<img width="2047" height="2030" alt="figure1_1" src="https://github.com/user-attachments/assets/93cdbda6-f8ef-4e47-88eb-3a434bfc6d3c" />
 
 *Figure 1. Control and result path of one tool call*
 
