@@ -8,7 +8,7 @@ Coding agents read README files, code comments and tool outputs. Instructions hi
 
 The platform is divided into separate containers, shown in Figure 1. The agent container runs the coding agent; the agent only asks and never runs a tool itself. The gateway container holds the security controls and the records. The executor container does the approved operations. A separate test launcher container starts the tests in a sandbox, which is a separate temporary container without network access. A key container makes the signing keys at startup and then stops. The agent cannot reach the Executor directly, because they are on different networks with the Gateway between them.
 
-<img width="100%" alt="Figure 1" src="https://github.com/user-attachments/assets/06a4d07d-3df6-4ff8-8902-65cd36199c16" />
+<img width="100%" alt="mimari-sema" src="https://github.com/user-attachments/assets/efc7982c-9ce0-4240-8b90-1019b992ece7" />
 
 *Figure 1. System architecture and the path of a tool call*
 
