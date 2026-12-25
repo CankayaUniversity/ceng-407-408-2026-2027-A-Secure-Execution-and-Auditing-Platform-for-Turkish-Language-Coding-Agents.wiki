@@ -10,6 +10,7 @@ This project aims to develop a secure execution and auditing platform for coding
 - [Research Objectives & Hypotheses](Research-Objectives-%26-Hypotheses)
 - [Project Plan](Project-Plan)
 - [Methodology / Experiment Design](Methodology-and-Experiment-Design)
+- [Final Report](Final-Report)
 
 ## Advisor
 
